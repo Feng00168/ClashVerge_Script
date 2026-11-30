@@ -321,61 +321,61 @@ proxy-groups:
     icon: "https://fastly.jsdelivr.net/gh/Feng00168/ClashVerge_Script@main/Icon/xiesita.png"
 
   - name: 香港节点
-    type: select
+    type: url-test
     include-all: true  
     filter: "(?i)(香港|hk|hongkong|hong kong)" 
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/hk.svg"
 
   - name: 澳门节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(澳门|mo|macao|macau)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/mo.svg"
 
   - name: 台湾节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(台湾|tw|taiwan)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/tw.svg"
 
   - name: 狮城节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(新加坡|sg|singapore)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/sg.svg"
 
   - name: 美国节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(美国|us|usa|america|united states)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/us.svg"
 
   - name: 日本节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(日本|jp|japan)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/jp.svg"
 
   - name: 韩国节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(韩国|kr|korea)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/kr.svg"
 
   - name: 俄罗斯节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(俄罗斯|俄国|ru|russia)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/ru.svg"
 
   - name: 德国节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(德国|de|germany)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/de.svg"
 
   - name: 法国节点
-    type: select
+    type: url-test
     include-all: true
     filter: "(?i)(法国|fr|france)"
     icon: "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/flags/fr.svg"
